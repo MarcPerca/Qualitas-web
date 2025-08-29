@@ -1,0 +1,214 @@
+/* =========================
+   GENERAL STYLES
+========================= */
+body, html {
+    height: 100%;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+    text-align: center;
+}
+
+header {
+    margin-bottom: 20px;
+}
+
+nav a {
+    margin-right: 10px;
+    text-decoration: none;
+    color: #007bff;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* =========================
+   CENTER CONTAINER (LOGIN/REGISTER/ADD FOOD)
+========================= */
+.center-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;     /* horizontal center */
+    min-height: auto;        /* ya no 100vh */
+    margin-top: 50px;        /* empuja el contenido hacia abajo */
+}
+
+.center-container-full {
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* vertical center */
+    align-items: center;     /* horizontal center */
+    min-height: 100vh;
+}
+
+
+.login-section,
+.add-food-section {
+    margin-top: 20px;
+    background-color: #f2f2f2;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.login-section input,
+.add-food-section input {
+    margin: 10px 0;
+    padding: 10px;
+    width: 250px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.login-section button,
+.add-food-section button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+}
+
+.login-section button:hover,
+.add-food-section button:hover {
+    background-color: #0056b3;
+}
+
+/* =========================
+   FLASH MESSAGES
+========================= */
+.flash-messages {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 15px;
+}
+
+.flash-messages li {
+    padding: 10px 15px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+/* Error messages */
+.flash-messages li.error {
+    background-color: #ffdddd;
+    border: 1px solid #ff5c5c;
+    color: #a70000;
+}
+
+/* Success messages */
+.flash-messages li.success {
+    background-color: #ddffdd;
+    border: 1px solid #5cff5c;
+    color: #006600;
+}
+
+/* =========================
+   FOOD TABLE
+========================= */
+.food-table {
+    width: 90%;
+    max-width: 800px;
+    border-collapse: collapse;
+    margin: 20px auto;
+    font-size: 16px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.food-table th,
+.food-table td {
+    padding: 12px 15px;
+    text-align: center;
+}
+
+.food-table th {
+    background-color: #007bff;
+    color: white;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.food-table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.food-table tr:hover {
+    background-color: #e0f0ff;
+    transition: background-color 0.3s;
+}
+
+.food-table td {
+    border-bottom: 1px solid #ddd;
+}
+
+/* =========================
+   ACTION BUTTONS (EDIT/DELETE)
+========================= */
+.btn-edit, .btn-delete {
+    padding: 5px 10px;
+    border-radius: 5px;
+    text-decoration: none;
+    color: white;
+    font-size: 0.9em;
+    margin: 0 5px; /* separación horizontal entre botones */
+    display: inline-block; /* importante para que estén en línea */
+}
+
+.btn-edit {
+    background-color: #ffc107;
+}
+
+.btn-edit:hover {
+    background-color: #e0a800;
+}
+
+.btn-delete {
+    background-color: #dc3545;
+}
+
+.btn-delete:hover {
+    background-color: #b02a37;
+}
+
+/* Centrar los botones en la celda */
+.food-table td:last-child {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* =========================
+   LINKS
+========================= */
+a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+header {
+    width: 100%;
+    background-color: #007bff;
+    padding: 10px 0;
+    margin-bottom: 20px;
+}
+
+header nav a {
+    color: white;
+    margin: 0 15px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+header nav a:hover {
+    text-decoration: underline;
+}
