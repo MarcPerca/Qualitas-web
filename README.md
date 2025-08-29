@@ -8,4 +8,3 @@ Technologies used:
 - SQLAlchemy
 - SQLite
 - HTML / CSS
-- bcrypt
